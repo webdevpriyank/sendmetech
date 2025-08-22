@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://sendmetech.com/sitemap.xml
+
+# Disallow certain files
+Disallow: /notes.md
+Disallow: /README.md
+
+# Allow important pages
+Allow: /index.html
+Allow: /software-development.html
+Allow: /ai-ml-integration.html
+Allow: /cloud-infrastructure.html
+Allow: /sendme-app.html
+Allow: /images/
+Allow: /styles.css

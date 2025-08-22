@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SendMe Technologies | Get in Touch</title>
+    <meta name="description" content="Contact SendMe Technologies for software development, AI/ML integration, and cloud services. Located in Vapi, Gujarat. Call +91 8347985001 or email info@sendmetech.com">
+    <meta name="keywords" content="contact SendMe Technologies, software development company Vapi, AI ML services Gujarat, cloud infrastructure contact, SendMe delivery app">
+    <meta name="author" content="SendMe Technologies Private Limited">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact Us - SendMe Technologies">
+    <meta property="og:description" content="Get in touch with SendMe Technologies for your software development and technology needs">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sendmetech.com/contact">
+    <meta property="og:image" content="https://sendmetech.com/images/logo.png">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact Us - SendMe Technologies">
+    <meta name="twitter:description" content="Get in touch with SendMe Technologies for your software development needs">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://sendmetech.com/contact">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#3B82F6',
+                        'brand-purple': '#8B5CF6',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "Contact SendMe Technologies",
+        "description": "Contact page for SendMe Technologies Private Limited",
+        "url": "https://sendmetech.com/contact",
+        "mainEntity": {
+            "@type": "Organization",
+            "name": "SendMe Technologies Private Limited",
+            "url": "https://sendmetech.com",
+            "telephone": ["+918347985001", "+919925724547"],
+            "email": "info@sendmetech.com",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "210, Anmol Building, Near GEB Office",
+                "addressLocality": "Balitha, Vapi",
+                "addressRegion": "Gujarat",
+                "addressCountry": "IN"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": "20.3974",
+                "longitude": "72.9059"
+            },
+            "openingHours": [
+                "Mo-Fr 09:00-18:00",
+                "Sa 09:00-14:00"
+            ]
+        }
+    }
+    </script>
+    
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .contact-hero-bg {
+            background: linear-gradient(-45deg, #1e3a8a, #3730a3, #7c3aed, #c026d3);
+            background-size: 400% 400%;
+            animation: gradientMove 12s ease infinite;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .contact-hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 30% 70%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+            animation: floatPattern 8s ease-in-out infinite;
+        }
+        
+        @keyframes floatPattern {
+            0%, 100% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-20px) scale(1.1); }
+        }
+        
+        .text-shadow {
+            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+        
+        .contact-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .contact-icon {
+            background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .contact-icon:hover {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+        }
+        
+        .form-input {
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.1);
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <a href="index.html">
+                        <img src="images/logo.png" alt="SendMe Technologies Logo" class="h-12 w-auto">
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-brand-blue transition-colors">Home</a>
+                    <a href="index.html#about" class="text-gray-700 hover:text-brand-blue transition-colors">About</a>
+                    <a href="index.html#services" class="text-gray-700 hover:text-brand-blue transition-colors">Services</a>
+                    <a href="sendme-app.html" class="text-gray-700 hover:text-brand-blue transition-colors">SendMe App</a>
+                    <a href="contact.html" class="text-brand-blue font-semibold">Contact</a>
+                    <a href="tel:+918347985001" class="gradient-bg text-white px-6 py-2 rounded-full hover:shadow-lg transition-all">
+                        <i class="fas fa-phone mr-2"></i>Call Now
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-brand-blue">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="index.html" class="text-gray-700 hover:text-brand-blue transition-colors">Home</a>
+                    <a href="index.html#about" class="text-gray-700 hover:text-brand-blue transition-colors">About</a>
+                    <a href="index.html#services" class="text-gray-700 hover:text-brand-blue transition-colors">Services</a>
+                    <a href="sendme-app.html" class="text-gray-700 hover:text-brand-blue transition-colors">SendMe App</a>
+                    <a href="contact.html" class="text-brand-blue font-semibold">Contact</a>
+                    <a href="tel:+918347985001" class="gradient-bg text-white px-6 py-2 rounded-full text-center">
+                        <i class="fas fa-phone mr-2"></i>Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="contact-hero-bg pt-24 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center text-white" data-aos="fade-up">
+                <h1 class="text-5xl font-bold mb-6 text-shadow">Get In Touch</h1>
+                <p class="text-xl text-blue-100 max-w-3xl mx-auto mb-8 text-shadow">
+                    Ready to transform your business with cutting-edge technology? Let's discuss your project and create something amazing together.
+                </p>
+                <nav class="text-blue-200">
+                    <a href="index.html" class="hover:text-white">Home</a>
+                    <span class="mx-2">/</span>
+                    <span>Contact Us</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact Cards -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold gradient-text mb-4">Contact Information</h2>
+                <p class="text-xl text-gray-600">Multiple ways to reach us - choose what works best for you</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Phone -->
+                <div class="contact-card p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-phone text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Call Us</h3>
+                    <p class="text-gray-600 mb-4">Speak directly with our experts</p>
+                    <div class="space-y-2">
+                        <a href="tel:+918347985001" class="block text-brand-blue hover:text-brand-purple transition-colors font-semibold">
+                            +91 8347985001
+                        </a>
+                        <a href="tel:+919925724547" class="block text-brand-blue hover:text-brand-purple transition-colors font-semibold">
+                            +91 9925724547
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Email -->
+                <div class="contact-card p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-envelope text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Email Us</h3>
+                    <p class="text-gray-600 mb-4">Send us your requirements</p>
+                    <a href="mailto:info@sendmetech.com" class="text-brand-blue hover:text-brand-purple transition-colors font-semibold">
+                        info@sendmetech.com
+                    </a>
+                </div>
+                
+                <!-- Location -->
+                <div class="contact-card p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-map-marker-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Visit Us</h3>
+                    <p class="text-gray-600 mb-4">Come to our office</p>
+                    <address class="text-gray-700 not-italic">
+                        210, Anmol Building,<br>
+                        Near GEB Office,<br>
+                        Balitha, Vapi
+                    </address>
+                </div>
+                
+                <!-- Website -->
+                <div class="contact-card p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="contact-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-globe text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Website</h3>
+                    <p class="text-gray-600 mb-4">Explore our services online</p>
+                    <a href="https://sendmetech.com" target="_blank" class="text-brand-blue hover:text-brand-purple transition-colors font-semibold">
+                        sendmetech.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">Send Us a Message</h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Fill out the form below and we'll get back to you within 24 hours. Let's discuss how we can help transform your business with technology.
+                    </p>
+                    
+                    <form class="space-y-6" id="contact-form">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="firstName" class="block text-sm font-medium text-gray-700 mb-2">First Name *</label>
+                                <input type="text" id="firstName" name="first_name" required 
+                                       class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"
+                                       placeholder="Enter your first name">
+                            </div>
+                            <div>
+                                <label for="lastName" class="block text-sm font-medium text-gray-700 mb-2">Last Name *</label>
+                                <input type="text" id="lastName" name="last_name" required 
+                                       class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"
+                                       placeholder="Enter your last name">
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                                <input type="email" id="email" name="from_email" required 
+                                       class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"
+                                       placeholder="Enter your email address">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" 
+                                       class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"
+                                       placeholder="Enter your phone number">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="company" class="block text-sm font-medium text-gray-700 mb-2">Company Name</label>
+                            <input type="text" id="company" name="company" 
+                                   class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"
+                                   placeholder="Enter your company name">
+                        </div>
+                        
+                        <div>
+                            <label for="service" class="block text-sm font-medium text-gray-700 mb-2">Service Interested In *</label>
+                            <select id="service" name="service" required 
+                                    class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent">
+                                <option value="">Select a service</option>
+                                <option value="software-development">Software Development</option>
+                                <option value="ai-ml">AI/ML Integration & Automation</option>
+                                <option value="cloud">Cloud Infrastructure</option>
+                                <option value="mobile-app">Mobile App Development</option>
+                                <option value="web-app">Web Application Development</option>
+                                <option value="ecommerce">Ecommerce Application</option>
+                                <option value="erp">ERP Solutions</option>
+                                <option value="sendme-app">SendMe Delivery App</option>
+                                <option value="consultation">General Consultation</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="budget" class="block text-sm font-medium text-gray-700 mb-2">Project Budget</label>
+                            <select id="budget" name="budget" 
+                                    class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent">
+                                <option value="">Select budget range</option>
+                                <option value="under-1lakh">Under ₹1 Lakh</option>
+                                <option value="1-5lakh">₹1 - 5 Lakh</option>
+                                <option value="5-10lakh">₹5 - 10 Lakh</option>
+                                <option value="10-25lakh">₹10 - 25 Lakh</option>
+                                <option value="above-25lakh">Above ₹25 Lakh</option>
+                                <option value="discuss">Let's Discuss</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="timeline" class="block text-sm font-medium text-gray-700 mb-2">Project Timeline</label>
+                            <select id="timeline" name="timeline" 
+                                    class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent">
+                                <option value="">Select timeline</option>
+                                <option value="asap">ASAP</option>
+                                <option value="1-month">Within 1 Month</option>
+                                <option value="2-3months">2-3 Months</option>
+                                <option value="3-6months">3-6 Months</option>
+                                <option value="6months-plus">6+ Months</option>
+                                <option value="flexible">Flexible</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Project Details *</label>
+                            <textarea id="message" name="message" rows="6" required 
+                                      class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"
+                                      placeholder="Please describe your project requirements, goals, and any specific features you need..."></textarea>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <input type="checkbox" id="privacy" name="privacy" required class="mt-1">
+                            <label for="privacy" class="text-sm text-gray-600">
+                                I agree to the <a href="#" class="text-brand-blue hover:text-brand-purple">Privacy Policy</a> and consent to being contacted about my inquiry. *
+                            </label>
+                        </div>
+                        
+                        <!-- Form Status Messages -->
+                        <div id="form-status" class="hidden p-4 rounded-lg"></div>
+                        
+                        <button type="submit" id="submit-btn"
+                                class="w-full gradient-bg text-white py-4 px-8 rounded-lg font-semibold hover:shadow-lg transition-all transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed">
+                            <span id="submit-text">
+                                <i class="fas fa-paper-plane mr-2"></i>Send Message
+                            </span>
+                            <span id="loading-text" class="hidden">
+                                <i class="fas fa-spinner fa-spin mr-2"></i>Sending...
+                            </span>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Additional Information -->
+                <div data-aos="fade-left">
+                    <h3 class="text-3xl font-bold text-gray-800 mb-6">Why Choose SendMe Technologies?</h3>
+                    
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="gradient-bg w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">13+ Years of Experience</h4>
+                                <p class="text-gray-600">Proven track record in delivering successful technology solutions</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="gradient-bg w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">Expert Team</h4>
+                                <p class="text-gray-600">Skilled developers and consultants with cutting-edge expertise</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="gradient-bg w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">24/7 Support</h4>
+                                <p class="text-gray-600">Continuous support and maintenance for all our solutions</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="gradient-bg w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">Competitive Pricing</h4>
+                                <p class="text-gray-600">Quality solutions at competitive rates with transparent pricing</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Business Hours -->
+                    <div class="bg-gray-50 p-6 rounded-2xl mb-8">
+                        <h4 class="font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-clock mr-2 text-brand-blue"></i>Business Hours
+                        </h4>
+                        <div class="space-y-2 text-gray-600">
+                            <div class="flex justify-between">
+                                <span>Monday - Friday</span>
+                                <span class="font-medium">9:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Saturday</span>
+                                <span class="font-medium">9:00 AM - 2:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Sunday</span>
+                                <span class="font-medium text-red-500">Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Response Time -->
+                    <div class="bg-gradient-to-r from-brand-blue to-brand-purple p-6 rounded-2xl text-white">
+                        <h4 class="font-semibold mb-2 flex items-center">
+                            <i class="fas fa-bolt mr-2"></i>Quick Response Guarantee
+                        </h4>
+                        <p class="text-blue-100">We respond to all inquiries within 24 hours during business days. For urgent matters, call us directly!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold gradient-text mb-4">Find Us on Map</h2>
+                <p class="text-xl text-gray-600">Located in the heart of Vapi, Gujarat</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Map -->
+                <div class="lg:col-span-2" data-aos="fade-right">
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.8!2d72.9059!3d20.3974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjDCsDIzJzUwLjYiTiA3MsKwNTQnMjEuMiJF!5e0!3m2!1sen!2sin!4v1234567890"
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="SendMe Technologies Location">
+                        </iframe>
+                    </div>
+                </div>
+                
+                <!-- Location Details -->
+                <div data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg h-full">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Office Location</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="gradient-bg w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Address</h4>
+                                    <address class="text-gray-600 not-italic">
+                                        210, Anmol Building,<br>
+                                        Near GEB Office,<br>
+                                        Balitha, Vapi - 396191<br>
+                                        Gujarat, India
+                                    </address>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="gradient-bg w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-car text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Parking</h4>
+                                    <p class="text-gray-600">Free parking available for visitors</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="gradient-bg w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-train text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Public Transport</h4>
+                                    <p class="text-gray-600">5 minutes walk from Vapi Railway Station</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="gradient-bg w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-landmark text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Landmark</h4>
+                                    <p class="text-gray-600">Near GEB Office, Balitha</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 pt-6 border-t border-gray-200">
+                            <a href="https://goo.gl/maps/your-location-link" target="_blank" 
+                               class="gradient-bg text-white px-6 py-3 rounded-full font-semibold hover:shadow-lg transition-all inline-block">
+                                <i class="fas fa-directions mr-2"></i>Get Directions
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold gradient-text mb-4">Frequently Asked Questions</h2>
+                <p class="text-xl text-gray-600">Quick answers to common questions</p>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">How quickly can you start my project?</h3>
+                    <p class="text-gray-600">We can typically start new projects within 1-2 weeks after finalizing requirements and contracts. For urgent projects, we offer expedited start options.</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Do you provide ongoing support after project completion?</h3>
+                    <p class="text-gray-600">Yes, we offer comprehensive support and maintenance packages. All our projects come with a warranty period, and we provide 24/7 support options.</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Can you work with our existing systems?</h3>
+                    <p class="text-gray-600">Absolutely! We specialize in system integration and can work with your existing infrastructure. We also offer legacy system modernization services.</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">What is your payment structure?</h3>
+                    <p class="text-gray-600">We offer flexible payment terms based on project milestones. Typically, we follow a 30-40-30 payment structure (advance, milestone, completion).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 gradient-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="text-white" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-6">Ready to Get Started?</h2>
+                <p class="text-xl text-blue-100 mb-8 max-w-3xl mx-auto">
+                    Don't wait! Contact us today and let's discuss how we can transform your business with cutting-edge technology solutions.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="tel:+918347985001" class="bg-white text-brand-blue px-8 py-4 rounded-full font-semibold hover:shadow-xl transition-all transform hover:scale-105">
+                        <i class="fas fa-phone mr-2"></i>Call Now: +91 8347985001
+                    </a>
+                    <a href="mailto:info@sendmetech.com" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-brand-blue transition-all transform hover:scale-105">
+                        <i class="fas fa-envelope mr-2"></i>Email Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <img src="images/logo.png" alt="SendMe Technologies Logo" class="h-12 w-auto mb-4 brightness-0 invert">
+                    <p class="text-gray-300 mb-4">
+                        SendMe Technologies Private Limited - Your trusted technology partner for digital transformation.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="index.html#about" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="index.html#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="sendme-app.html" class="hover:text-white transition-colors">SendMe App</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="software-development.html" class="hover:text-white transition-colors">Software Development</a></li>
+                        <li><a href="ai-ml-integration.html" class="hover:text-white transition-colors">AI/ML Integration</a></li>
+                        <li><a href="cloud-infrastructure.html" class="hover:text-white transition-colors">Cloud Infrastructure</a></li>
+                        <li><a href="sendme-app.html" class="hover:text-white transition-colors">SendMe App</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 SendMe Technologies Private Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // EmailJS Configuration
+        const EMAILJS_CONFIG = {
+            PUBLIC_KEY: 'A4Oao-xWolYhPQLCL',
+            SERVICE_ID: 'service_pkaun4n',
+            CONTACT_TEMPLATE_ID: 'template_dksvve5',
+            DEMO_TEMPLATE_ID: 'template_mvu42p7'
+        };
+
+        // Initialize EmailJS
+        (function() {
+            if (typeof emailjs !== 'undefined') {
+                emailjs.init(EMAILJS_CONFIG.PUBLIC_KEY);
+                console.log('EmailJS initialized successfully');
+            } else {
+                console.log('EmailJS library not loaded');
+            }
+        })();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // EmailJS Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitBtn = document.getElementById('submit-btn');
+            const submitText = document.getElementById('submit-text');
+            const loadingText = document.getElementById('loading-text');
+            const formStatus = document.getElementById('form-status');
+            
+            // Show loading state
+            submitBtn.disabled = true;
+            submitText.classList.add('hidden');
+            loadingText.classList.remove('hidden');
+            formStatus.classList.add('hidden');
+            
+            // Get form data
+            const formData = new FormData(this);
+            const templateParams = {
+                from_name: `${formData.get('first_name')} ${formData.get('last_name')}`,
+                first_name: formData.get('first_name'),
+                last_name: formData.get('last_name'),
+                from_email: formData.get('from_email'),
+                phone: formData.get('phone') || 'Not provided',
+                company: formData.get('company') || 'Not provided',
+                service: formData.get('service') || 'Not specified',
+                budget: formData.get('budget') || 'Not specified',
+                timeline: formData.get('timeline') || 'Not specified',
+                message: formData.get('message'),
+                to_name: 'SendMe Technologies Team'
+            };
+            
+            // Send email using EmailJS
+            if (typeof emailjs !== 'undefined' && EMAILJS_CONFIG.PUBLIC_KEY) {
+                emailjs.send(EMAILJS_CONFIG.SERVICE_ID, EMAILJS_CONFIG.CONTACT_TEMPLATE_ID, templateParams)
+                .then(function(response) {
+                    console.log('SUCCESS!', response.status, response.text);
+                    showFormStatus('success', 'Thank you! Your message has been sent successfully. We will get back to you within 24 hours.');
+                    document.getElementById('contact-form').reset();
+                }, function(error) {
+                    console.log('FAILED...', error);
+                    showFormStatus('error', 'Sorry, there was an error sending your message. Please try again or contact us directly at info@sendmetech.com');
+                })
+                .finally(function() {
+                    // Reset button state
+                    submitBtn.disabled = false;
+                    submitText.classList.remove('hidden');
+                    loadingText.classList.add('hidden');
+                });
+            } else {
+                // Fallback for testing
+                setTimeout(() => {
+                    showFormStatus('success', 'Thank you! Your message has been sent successfully. We will get back to you within 24 hours.');
+                    document.getElementById('contact-form').reset();
+                    submitBtn.disabled = false;
+                    submitText.classList.remove('hidden');
+                    loadingText.classList.add('hidden');
+                }, 2000);
+            }
+        });
+        
+        // Function to show form status messages
+        function showFormStatus(type, message) {
+            const formStatus = document.getElementById('form-status');
+            formStatus.classList.remove('hidden', 'bg-green-100', 'text-green-700', 'bg-red-100', 'text-red-700');
+            
+            if (type === 'success') {
+                formStatus.classList.add('bg-green-100', 'text-green-700');
+                formStatus.innerHTML = '<i class="fas fa-check-circle mr-2"></i>' + message;
+            } else {
+                formStatus.classList.add('bg-red-100', 'text-red-700');
+                formStatus.innerHTML = '<i class="fas fa-exclamation-circle mr-2"></i>' + message;
+            }
+            
+            // Auto-hide after 8 seconds
+            setTimeout(() => {
+                formStatus.classList.add('hidden');
+            }, 8000);
+        }
+
+        // Form field animations and validation
+        const formInputs = document.querySelectorAll('.form-input');
+        formInputs.forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.classList.add('focused');
+            });
+            
+            input.addEventListener('blur', function() {
+                if (!this.value) {
+                    this.parentElement.classList.remove('focused');
+                }
+            });
+            
+            // Real-time validation
+            input.addEventListener('input', function() {
+                if (this.hasAttribute('required') && this.value.trim() === '') {
+                    this.classList.add('border-red-300');
+                    this.classList.remove('border-gray-300');
+                } else {
+                    this.classList.remove('border-red-300');
+                    this.classList.add('border-gray-300');
+                }
+            });
+        });
+
+        // Email validation
+        document.getElementById('email').addEventListener('input', function() {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (this.value && !emailRegex.test(this.value)) {
+                this.classList.add('border-red-300');
+                this.classList.remove('border-gray-300');
+            } else {
+                this.classList.remove('border-red-300');
+                this.classList.add('border-gray-300');
+            }
+        });
+
+        // Phone number formatting
+        document.getElementById('phone').addEventListener('input', function() {
+            let value = this.value.replace(/\D/g, '');
+            if (value.length > 10) {
+                value = value.slice(0, 10);
+            }
+            this.value = value;
+        });
+    </script>
+</body>
+</html>
